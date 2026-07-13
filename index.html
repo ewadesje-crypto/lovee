@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>لأيوش الأميرة</title>
+    <style>
+        body { background-color: #000; margin: 0; display: flex; flex-direction: column; align-items: center; color: white; font-family: sans-serif; min-height: 100vh; }
+        
+        #welcome-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #000; display: flex; align-items: center; justify-content: center; z-index: 100; font-size: 35px; animation: fadeOut 2s forwards 3s; }
+
+        #rose-svg { width: 400px; height: 400px; margin-top: 50px; }
+        #rose-path { stroke: #ff0000; stroke-width: 5; fill: none; stroke-dasharray: 3000; stroke-dashoffset: 3000; animation: drawRose 5s linear forwards 3s; }
+        
+        @keyframes drawRose { to { stroke-dashoffset: 0; } }
+        @keyframes fadeOut { to { opacity: 0; visibility: hidden; } }
+        @keyframes fadeIn { to { opacity: 1; } }
+
+        .text-box { font-size: 22px; text-align: center; max-width: 80%; margin-top: 20px; line-height: 1.8; opacity: 0; position: absolute; top: 450px; }
+        
+        #text1 { animation: fadeIn 2s forwards 8s, fadeOut 2s forwards 18s; }
+        #text2 { animation: fadeIn 2s forwards 20s; }
+        
+        .image-link { display: block; margin-top: 20px; cursor: pointer; }
+        img { width: 250px; border-radius: 20px; border: 3px solid #ff0000; transition: transform 0.3s; }
+        img:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <div id="welcome-overlay">أهلاً وسهلاً بالأميرة الصغيرة أيوش ❤️</div>
+
+    <svg id="rose-svg" viewBox="0 0 500 500">
+        <path id="rose-path" d="M250,50 C280,20 350,20 380,50 C420,90 420,150 380,180 C350,210 280,210 250,180 C220,210 150,210 120,180 C80,150 80,90 120,50 C150,20 220,20 250,50 Z M250,50 C220,80 220,150 250,180 M250,180 L250,450 M250,300 L200,280 M250,350 L300,330" fill="none" stroke="red" stroke-width="5"/>
+    </svg>
+
+    <div id="text1" class="text-box">
+        أفضل يوم في حياتي هو اليوم الذي تعرفت فيه على فتاة، جمالها يفوق الوصف، ولها عينان تجعلاني أسهر طوال الليل أفكر بهما. ولها خدود أنسى كل شيء عندما أراهما. أنتِ لستِ شيئًا في حياتي... أنتِ كل حياتي. ❤️
+    </div>
+
+    <div id="text2" class="text-box">
+        يوم 20 الشهر 7 مو مجرد يوم عابر، هاد يوم اجت فيه أحلى وأكيت وأدلع بنت بالكون، وهاد اليوم اجت فيه أغلى بنت على قلبي. البنت الي حبيتها كتير وحبيت عيونها وتفاصيلها وكل شي فيها، أدق تفاصيل فيها أعشقها، صوتها، دلعها، كياتتها، دبدبتها وقت تدبدب عليّ.<br>
+        بهاد اليوم اجت البنت الي تسعدني كتير وبنفس الوقت تجنني 🙂
+        <br>
+        <a href="https://bit.ly/3Oq1234" target="_blank" class="image-link">
+            <img src="IMG_20260709_162354.jpg" alt="الأميرة">
+        </a>
+    </div>
+
+</body>
+</html>
